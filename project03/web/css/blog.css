@@ -1,0 +1,48 @@
+.main {
+    width: 1024px;
+    margin: 22px auto;
+    padding: 12px;
+    background: white;
+    box-shadow: 0 0 25px #888888;
+}
+
+.main .title {
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-bottom: 4px;
+    font-size: 26px;
+}
+.main .subtitle {
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-bottom: 4px;
+    font-size: 16px;
+    border-bottom: dashed 1px #DDDDDD;
+}
+.main .subtitle .slabel {
+    background: #59a3ff;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius: 6px;
+    font-size: 8px;
+    display: block;
+    float: left;
+    margin-right: 4px;
+    color: white;
+}
+
+.main .subtitle .desc {
+    margin-top: 10px;
+}
+
+.main .subtitle .time {
+    float: right;
+}
+
+.main .content {
+    margin: 10px;
+    margin-bottom: 30px;
+
+}

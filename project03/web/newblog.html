@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>仓颉语言学习博客</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <link href="./source/images/favicon.ico" rel="shortcut icon"/>
+    <link href="./source/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="./source/css/common.css">
+	<link rel="stylesheet" type="text/css" href="./source/css/newblog.css">
+</head>
+<body>
+	<div class="top">
+        <span><a href="./newblog">新增博客</a></span>
+        <span><a href="./blogs">博客列表</a></span>
+	</div>
+    <div class="header">
+        <div class="headercontent">
+            <div class="title">仓颉语言学习博客</div>
+            <div class="subtitle">This is a blog site of Cangjie.</div>
+        </div>
+	</div>
+    <div class="main">
+        <div class="section">
+            <div class="title">
+                创建新的博客
+            </div>
+            <div class="content">
+                <form method="post" action="./insertBlog" enctype="application/x-www-form-urlencoded">
+                    <input id="ititle" type="text" name="name" placeholder="请输入博客名称" value=""></input>
+                    <textarea id="icontent" name="content" placeholder="请输入博客内容" ></textarea>
+                    <select name="sid" id='itype'>
+                        <option value ="0">感悟</option>
+                        <option value ="1">教程</option>
+                        <option value ="2">随笔</option>
+                    </select>
+                    <div class="buttongroup">
+                        <input type="submit" value="确定"/>
+                        <a href="./blogs" style="color: black;"><input type="button" value="返回"/></a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div>Yu Dong 董昱 Tel. +86 15110090085 E-mail://dongyu1009#163.com</div>
+        <div>Designed By Yu Dong.</div>
+    </div>
+    <script src="./source/js/jquery.min.js"></script>
+    <script src="./source/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="./source/js/common.js"></script>
+</body>
+</html>
